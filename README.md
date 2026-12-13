@@ -1,5 +1,9 @@
 # QC-01 · Satellite quantum links
 
+[Quantum lab](https://github.com/alvarovillalbaa/quantum) · [Study results](https://github.com/alvarovillalbaa/quantum/blob/main/docs/synthesis/findings.md)
+
+[Scheduling](https://github.com/alvarovillalbaa/quantum-network-optimization) uses these pass yields. [Resource estimation](https://github.com/alvarovillalbaa/quantum-resource-estimation) compares memory settings.
+
 Can a finite sample change which contact would deliver the most key material?
 The first experiment compares modeled yields with and without a statistical
 margin, using identical loss, time, error, source rate and sampling cost.
